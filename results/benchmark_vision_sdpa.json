@@ -1,0 +1,257 @@
+[
+  {
+    "case_name": "photo_landscape",
+    "number_of_tiles": 13,
+    "processor_seconds_median": 0.22375842199994622,
+    "total_seconds_median": 42.714713202999974,
+    "vision_encoder_seconds_median": 30.980219599000066,
+    "connector_seconds_median": 0.1473303830000532,
+    "decoder_prefill_seconds_median": 3.7908462359998794,
+    "language_model_head_prefill_seconds_median": 0.017031328000030044,
+    "decode_milliseconds_per_token_median": 116.99775757142922,
+    "generated_token_count": 64,
+    "peak_resident_megabytes_maximum": 2117.1484375,
+    "peak_swap_used_megabytes_maximum": 1282.97265625,
+    "tokens_identical_across_runs": true,
+    "tokens_match_baseline": true,
+    "all_runs": [
+      {
+        "total_seconds": 44.09532072000002,
+        "vision_encoder_seconds": 31.978844191999997,
+        "connector_seconds": 0.16947224599994115,
+        "decoder_prefill_seconds": 3.7908462359998794,
+        "language_model_head_prefill_seconds": 0.017031328000030044,
+        "decode_steps": 63,
+        "decode_milliseconds_per_token": 126.37212684127181,
+        "peak_resident_megabytes": 2109.34765625,
+        "peak_swap_used_megabytes": 1268.69140625
+      },
+      {
+        "total_seconds": 42.714713202999974,
+        "vision_encoder_seconds": 30.980219599000066,
+        "connector_seconds": 0.1410284999999476,
+        "decoder_prefill_seconds": 4.030221377000089,
+        "language_model_head_prefill_seconds": 0.017592879999938305,
+        "decode_steps": 63,
+        "decode_milliseconds_per_token": 116.99775757142922,
+        "peak_resident_megabytes": 2117.1484375,
+        "peak_swap_used_megabytes": 1282.97265625
+      },
+      {
+        "total_seconds": 41.99183459899996,
+        "vision_encoder_seconds": 30.662435303999928,
+        "connector_seconds": 0.1473303830000532,
+        "decoder_prefill_seconds": 3.7033954689998154,
+        "language_model_head_prefill_seconds": 0.0162325429998873,
+        "decode_steps": 63,
+        "decode_milliseconds_per_token": 115.9157623651084,
+        "peak_resident_megabytes": 2108.38671875,
+        "peak_swap_used_megabytes": 1282.72265625
+      }
+    ]
+  },
+  {
+    "case_name": "document_portrait",
+    "number_of_tiles": 13,
+    "processor_seconds_median": 0.21786921699981576,
+    "total_seconds_median": 34.91571375400008,
+    "vision_encoder_seconds_median": 29.779294113000105,
+    "connector_seconds_median": 0.15387081899984878,
+    "decoder_prefill_seconds_median": 3.2925627619999887,
+    "language_model_head_prefill_seconds_median": 0.014519500999995216,
+    "decode_milliseconds_per_token_median": 115.96469828573065,
+    "generated_token_count": 15,
+    "peak_resident_megabytes_maximum": 2108.64453125,
+    "peak_swap_used_megabytes_maximum": 1282.72265625,
+    "tokens_identical_across_runs": true,
+    "tokens_match_baseline": true,
+    "all_runs": [
+      {
+        "total_seconds": 35.705683645000136,
+        "vision_encoder_seconds": 30.393551723999963,
+        "connector_seconds": 0.14802212100016732,
+        "decoder_prefill_seconds": 3.431158600999879,
+        "language_model_head_prefill_seconds": 0.02234939300001315,
+        "decode_steps": 14,
+        "decode_milliseconds_per_token": 117.61043235714753,
+        "peak_resident_megabytes": 2108.64453125,
+        "peak_swap_used_megabytes": 1282.72265625
+      },
+      {
+        "total_seconds": 34.50131664700007,
+        "vision_encoder_seconds": 29.439545551000037,
+        "connector_seconds": 0.1762100799999189,
+        "decoder_prefill_seconds": 3.192054182999982,
+        "language_model_head_prefill_seconds": 0.012268017999986114,
+        "decode_steps": 14,
+        "decode_milliseconds_per_token": 115.96469828573065,
+        "peak_resident_megabytes": 2068.31640625,
+        "peak_swap_used_megabytes": 1281.47265625
+      },
+      {
+        "total_seconds": 34.91571375400008,
+        "vision_encoder_seconds": 29.779294113000105,
+        "connector_seconds": 0.15387081899984878,
+        "decoder_prefill_seconds": 3.2925627619999887,
+        "language_model_head_prefill_seconds": 0.014519500999995216,
+        "decode_steps": 14,
+        "decode_milliseconds_per_token": 115.62325157141069,
+        "peak_resident_megabytes": 2095.3984375,
+        "peak_swap_used_megabytes": 1281.97265625
+      }
+    ]
+  },
+  {
+    "case_name": "bar_chart",
+    "number_of_tiles": 9,
+    "processor_seconds_median": 0.1263459930000863,
+    "total_seconds_median": 22.80824541999982,
+    "vision_encoder_seconds_median": 20.310285454999985,
+    "connector_seconds_median": 0.07860612299987224,
+    "decoder_prefill_seconds_median": 2.1268942639999295,
+    "language_model_head_prefill_seconds_median": 0.01464962199997899,
+    "decode_milliseconds_per_token_median": 127.92252000008375,
+    "generated_token_count": 3,
+    "peak_resident_megabytes_maximum": 1997.11328125,
+    "peak_swap_used_megabytes_maximum": 1281.72265625,
+    "tokens_identical_across_runs": true,
+    "tokens_match_baseline": true,
+    "all_runs": [
+      {
+        "total_seconds": 22.837448785000106,
+        "vision_encoder_seconds": 20.23031099800005,
+        "connector_seconds": 0.09719736299985016,
+        "decoder_prefill_seconds": 2.1268942639999295,
+        "language_model_head_prefill_seconds": 0.01353407600004175,
+        "decode_steps": 2,
+        "decode_milliseconds_per_token": 169.59431599991603,
+        "peak_resident_megabytes": 1997.11328125,
+        "peak_swap_used_megabytes": 1281.72265625
+      },
+      {
+        "total_seconds": 22.777252765999947,
+        "vision_encoder_seconds": 20.310285454999985,
+        "connector_seconds": 0.07153100000004997,
+        "decoder_prefill_seconds": 2.0938837950000107,
+        "language_model_head_prefill_seconds": 0.017914307999944867,
+        "decode_steps": 2,
+        "decode_milliseconds_per_token": 127.92252000008375,
+        "peak_resident_megabytes": 1991.90234375,
+        "peak_swap_used_megabytes": 1281.22265625
+      },
+      {
+        "total_seconds": 22.80824541999982,
+        "vision_encoder_seconds": 20.332109445000015,
+        "connector_seconds": 0.07860612299987224,
+        "decoder_prefill_seconds": 2.145655915000134,
+        "language_model_head_prefill_seconds": 0.01464962199997899,
+        "decode_steps": 2,
+        "decode_milliseconds_per_token": 101.15495549996467,
+        "peak_resident_megabytes": 1991.33984375,
+        "peak_swap_used_megabytes": 1281.22265625
+      }
+    ]
+  },
+  {
+    "case_name": "banner_panorama",
+    "number_of_tiles": 5,
+    "processor_seconds_median": 0.07371641399981854,
+    "total_seconds_median": 13.99160999999981,
+    "vision_encoder_seconds_median": 10.972428887999968,
+    "connector_seconds_median": 0.0528644890000578,
+    "decoder_prefill_seconds_median": 1.0636087590000898,
+    "language_model_head_prefill_seconds_median": 0.011596036999890202,
+    "decode_milliseconds_per_token_median": 89.91874790002612,
+    "generated_token_count": 21,
+    "peak_resident_megabytes_maximum": 1766.3828125,
+    "peak_swap_used_megabytes_maximum": 1281.22265625,
+    "tokens_identical_across_runs": true,
+    "tokens_match_baseline": true,
+    "all_runs": [
+      {
+        "total_seconds": 13.99160999999981,
+        "vision_encoder_seconds": 10.996046635000084,
+        "connector_seconds": 0.0528644890000578,
+        "decoder_prefill_seconds": 1.0636087590000898,
+        "language_model_head_prefill_seconds": 0.010942456000066159,
+        "decode_steps": 20,
+        "decode_milliseconds_per_token": 91.32273169999507,
+        "peak_resident_megabytes": 1766.3828125,
+        "peak_swap_used_megabytes": 1281.22265625
+      },
+      {
+        "total_seconds": 13.87706500000013,
+        "vision_encoder_seconds": 10.941590755000107,
+        "connector_seconds": 0.036109743999986676,
+        "decoder_prefill_seconds": 1.0603311239999584,
+        "language_model_head_prefill_seconds": 0.011596036999890202,
+        "decode_steps": 20,
+        "decode_milliseconds_per_token": 89.37982675003013,
+        "peak_resident_megabytes": 1763.05078125,
+        "peak_swap_used_megabytes": 1281.22265625
+      },
+      {
+        "total_seconds": 14.100472301000082,
+        "vision_encoder_seconds": 10.972428887999968,
+        "connector_seconds": 0.059922177000089505,
+        "decoder_prefill_seconds": 1.2194206479998684,
+        "language_model_head_prefill_seconds": 0.01222336799992263,
+        "decode_steps": 20,
+        "decode_milliseconds_per_token": 89.91874790002612,
+        "peak_resident_megabytes": 1761.70703125,
+        "peak_swap_used_megabytes": 1280.47265625
+      }
+    ]
+  },
+  {
+    "case_name": "photo_square",
+    "number_of_tiles": 17,
+    "processor_seconds_median": 0.4242166859999088,
+    "total_seconds_median": 47.902644996999925,
+    "vision_encoder_seconds_median": 40.22775533999993,
+    "connector_seconds_median": 0.20907962699993732,
+    "decoder_prefill_seconds_median": 5.6205625610000425,
+    "language_model_head_prefill_seconds_median": 0.015434977999802868,
+    "decode_milliseconds_per_token_median": 138.45543524996629,
+    "generated_token_count": 9,
+    "peak_resident_megabytes_maximum": 2341.38671875,
+    "peak_swap_used_megabytes_maximum": 1467.25,
+    "tokens_identical_across_runs": true,
+    "tokens_match_baseline": true,
+    "all_runs": [
+      {
+        "total_seconds": 48.918325461999984,
+        "vision_encoder_seconds": 41.851913061999994,
+        "connector_seconds": 0.20907962699993732,
+        "decoder_prefill_seconds": 5.6205625610000425,
+        "language_model_head_prefill_seconds": 0.029653628999994908,
+        "decode_steps": 8,
+        "decode_milliseconds_per_token": 138.45543524996629,
+        "peak_resident_megabytes": 2335.8125,
+        "peak_swap_used_megabytes": 1467.25
+      },
+      {
+        "total_seconds": 47.902644996999925,
+        "vision_encoder_seconds": 40.22775533999993,
+        "connector_seconds": 0.20760153199989873,
+        "decoder_prefill_seconds": 6.166912316999969,
+        "language_model_head_prefill_seconds": 0.015434977999802868,
+        "decode_steps": 8,
+        "decode_milliseconds_per_token": 147.6847022500749,
+        "peak_resident_megabytes": 2341.38671875,
+        "peak_swap_used_megabytes": 1466.25
+      },
+      {
+        "total_seconds": 46.94095721200006,
+        "vision_encoder_seconds": 40.18191048300014,
+        "connector_seconds": 0.22199006799996823,
+        "decoder_prefill_seconds": 5.42420551500004,
+        "language_model_head_prefill_seconds": 0.013454171999910614,
+        "decode_steps": 8,
+        "decode_milliseconds_per_token": 124.40730324996707,
+        "peak_resident_megabytes": 2341.3828125,
+        "peak_swap_used_megabytes": 1465.5
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+         3330 function calls (3312 primitive calls) in 0.374 seconds
+
+   Ordered by: cumulative time
+   List reduced from 235 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.374    0.374 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/processing_idefics3.py:87(__call__)
+        1    0.000    0.000    0.372    0.372 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/processing_utils.py:766(_process_images)
+        1    0.000    0.000    0.372    0.372 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_processing_utils.py:215(__call__)
+        1    0.000    0.000    0.372    0.372 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:208(preprocess)
+        1    0.000    0.000    0.372    0.372 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_processing_utils.py:382(preprocess)
+        1    0.013    0.013    0.372    0.372 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_processing_utils.py:297(_preprocess_image_like_inputs)
+        1    0.000    0.000    0.348    0.348 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:319(_preprocess)
+        3    0.000    0.000    0.174    0.058 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:216(resize)
+        3    0.000    0.000    0.174    0.058 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_processing_backends.py:554(resize)
+        3    0.000    0.000    0.174    0.058 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_transforms.py:316(resize)
+        3    0.000    0.000    0.134    0.045 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/PIL/Image.py:2332(resize)
+        3    0.134    0.045    0.134    0.045 {method 'resize' of 'ImagingCore' objects}
+       32    0.066    0.002    0.089    0.003 {built-in method numpy.array}
+        1    0.000    0.000    0.079    0.079 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:340(<listcomp>)
+        1    0.000    0.000    0.079    0.079 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:341(<listcomp>)
+        1    0.000    0.000    0.060    0.060 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:347(<listcomp>)
+        1    0.000    0.000    0.060    0.060 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:348(<listcomp>)
+        1    0.000    0.000    0.060    0.060 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:266(resize_for_vision_encoder)
+        1    0.000    0.000    0.059    0.059 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:393(<listcomp>)
+       13    0.000    0.000    0.059    0.005 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_processing_backends.py:619(normalize)
+       13    0.058    0.004    0.059    0.005 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_transforms.py:387(normalize)
+        1    0.000    0.000    0.036    0.036 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:231(split_images)
+        1    0.000    0.000    0.033    0.033 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:391(<listcomp>)
+       13    0.000    0.000    0.033    0.003 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_processing_backends.py:605(rescale)
+       13    0.010    0.001    0.033    0.003 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/image_transforms.py:92(rescale)
+       29    0.025    0.001    0.025    0.001 {method 'astype' of 'numpy.ndarray' objects}
+       39    0.023    0.001    0.023    0.001 {built-in method numpy.zeros}
+        4    0.000    0.000    0.022    0.006 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/PIL/Image.py:809(__array_interface__)
+        4    0.000    0.000    0.022    0.006 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/PIL/Image.py:847(tobytes)
+       13    0.000    0.000    0.020    0.002 /home/nithin/miniconda3/envs/smolvlm_optimization/lib/python3.11/site-packages/transformers/models/idefics3/image_processing_pil_idefics3.py:286(pad)
+
+

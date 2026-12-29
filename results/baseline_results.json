@@ -1,0 +1,262 @@
+[
+  {
+    "case_name": "photo_landscape",
+    "number_of_tiles": 13,
+    "input_token_count": 876,
+    "processor_seconds_median": 0.2545898739999757,
+    "total_seconds_median": 65.65447618199983,
+    "vision_encoder_seconds_median": 51.653558803000124,
+    "connector_seconds_median": 0.2508057600000484,
+    "decoder_prefill_seconds_median": 5.092921483000055,
+    "language_model_head_prefill_seconds_median": 0.6674702469999829,
+    "decode_milliseconds_per_token_median": 123.32820595237435,
+    "generated_token_count": 64,
+    "peak_resident_megabytes_maximum": 3127.13671875,
+    "peak_swap_used_megabytes_maximum": 1.51171875,
+    "tokens_identical_across_runs": true,
+    "answer_text": " The image depicts a large, historic statue of Liberty situated on a small island in a body of water. The statue is a green, cylindrical structure with a human figure at the top, which is the actual statue of Liberty. The statue is mounted on a pedestal that is supported by a cylindrical tower. The pedestal",
+    "all_runs": [
+      {
+        "total_seconds": 66.22537763800005,
+        "vision_encoder_seconds": 51.79412934700008,
+        "connector_seconds": 0.2508057600000484,
+        "decoder_prefill_seconds": 5.564153042000044,
+        "language_model_head_prefill_seconds": 0.6151977810000062,
+        "decode_steps": 63,
+        "decode_milliseconds_per_token": 123.32820595237435,
+        "peak_resident_megabytes": 3127.13671875,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 65.65447618199983,
+        "vision_encoder_seconds": 51.653558803000124,
+        "connector_seconds": 0.26434438900014356,
+        "decoder_prefill_seconds": 4.981191474999832,
+        "language_model_head_prefill_seconds": 0.6921890979999716,
+        "decode_steps": 63,
+        "decode_milliseconds_per_token": 122.10653665079008,
+        "peak_resident_megabytes": 3096.6171875,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 64.8690123419999,
+        "vision_encoder_seconds": 50.098874518,
+        "connector_seconds": 0.23114171499992153,
+        "decoder_prefill_seconds": 5.092921483000055,
+        "language_model_head_prefill_seconds": 0.6674702469999829,
+        "decode_steps": 63,
+        "decode_milliseconds_per_token": 133.37806225396008,
+        "peak_resident_megabytes": 3122.66796875,
+        "peak_swap_used_megabytes": 1.51171875
+      }
+    ]
+  },
+  {
+    "case_name": "document_portrait",
+    "number_of_tiles": 13,
+    "input_token_count": 879,
+    "processor_seconds_median": 0.33047381599999426,
+    "total_seconds_median": 61.30614607899997,
+    "vision_encoder_seconds_median": 51.29001410199999,
+    "connector_seconds_median": 0.2958920969999781,
+    "decoder_prefill_seconds_median": 5.547677477999969,
+    "language_model_head_prefill_seconds_median": 0.7048569930000212,
+    "decode_milliseconds_per_token_median": 206.8248315714527,
+    "generated_token_count": 15,
+    "peak_resident_megabytes_maximum": 3184.15234375,
+    "peak_swap_used_megabytes_maximum": 1.51171875,
+    "tokens_identical_across_runs": true,
+    "answer_text": " The title of this document is \"Quarterly Water Usage Report.\"",
+    "all_runs": [
+      {
+        "total_seconds": 56.921409434,
+        "vision_encoder_seconds": 48.4871934119999,
+        "connector_seconds": 0.22338381999998091,
+        "decoder_prefill_seconds": 5.048882386999821,
+        "language_model_head_prefill_seconds": 0.7048569930000212,
+        "decode_steps": 14,
+        "decode_milliseconds_per_token": 162.43548800002827,
+        "peak_resident_megabytes": 3162.26171875,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 61.30614607899997,
+        "vision_encoder_seconds": 51.29001410199999,
+        "connector_seconds": 0.2958920969999781,
+        "decoder_prefill_seconds": 5.547677477999969,
+        "language_model_head_prefill_seconds": 0.6713312209999458,
+        "decode_steps": 14,
+        "decode_milliseconds_per_token": 225.12145457138948,
+        "peak_resident_megabytes": 3184.05859375,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 71.37315900899989,
+        "vision_encoder_seconds": 60.54674733600018,
+        "connector_seconds": 0.37542360100019323,
+        "decoder_prefill_seconds": 6.364331001999972,
+        "language_model_head_prefill_seconds": 0.7958847029999561,
+        "decode_steps": 14,
+        "decode_milliseconds_per_token": 206.8248315714527,
+        "peak_resident_megabytes": 3184.15234375,
+        "peak_swap_used_megabytes": 1.51171875
+      }
+    ]
+  },
+  {
+    "case_name": "bar_chart",
+    "number_of_tiles": 9,
+    "input_token_count": 612,
+    "processor_seconds_median": 0.2570102009999573,
+    "total_seconds_median": 39.95988601499994,
+    "vision_encoder_seconds_median": 33.99457496500008,
+    "connector_seconds_median": 0.22258912400002373,
+    "decoder_prefill_seconds_median": 3.5097066069999983,
+    "language_model_head_prefill_seconds_median": 0.7886722529999588,
+    "decode_milliseconds_per_token_median": 167.02631750013097,
+    "generated_token_count": 3,
+    "peak_resident_megabytes_maximum": 2903.44140625,
+    "peak_swap_used_megabytes_maximum": 1.51171875,
+    "tokens_identical_across_runs": true,
+    "answer_text": " Thu",
+    "all_runs": [
+      {
+        "total_seconds": 46.891058723000015,
+        "vision_encoder_seconds": 40.36539023600017,
+        "connector_seconds": 0.24999036500003058,
+        "decoder_prefill_seconds": 5.019862713999828,
+        "language_model_head_prefill_seconds": 0.855896303999998,
+        "decode_steps": 2,
+        "decode_milliseconds_per_token": 119.84344300003613,
+        "peak_resident_megabytes": 2777.03125,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 39.95988601499994,
+        "vision_encoder_seconds": 33.99457496500008,
+        "connector_seconds": 0.2010420870001326,
+        "decoder_prefill_seconds": 3.3404348560000017,
+        "language_model_head_prefill_seconds": 0.6996268960001544,
+        "decode_steps": 2,
+        "decode_milliseconds_per_token": 643.1426935001809,
+        "peak_resident_megabytes": 2779.36328125,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 37.88586604200009,
+        "vision_encoder_seconds": 32.72150828900021,
+        "connector_seconds": 0.22258912400002373,
+        "decoder_prefill_seconds": 3.5097066069999983,
+        "language_model_head_prefill_seconds": 0.7886722529999588,
+        "decode_steps": 2,
+        "decode_milliseconds_per_token": 167.02631750013097,
+        "peak_resident_megabytes": 2903.44140625,
+        "peak_swap_used_megabytes": 1.51171875
+      }
+    ]
+  },
+  {
+    "case_name": "banner_panorama",
+    "number_of_tiles": 5,
+    "input_token_count": 347,
+    "processor_seconds_median": 0.12571549699987372,
+    "total_seconds_median": 22.769669714999964,
+    "vision_encoder_seconds_median": 17.134944143999974,
+    "connector_seconds_median": 0.13148058600017976,
+    "decoder_prefill_seconds_median": 2.563689824999983,
+    "language_model_head_prefill_seconds_median": 0.6838712019998638,
+    "decode_milliseconds_per_token_median": 99.40095389999897,
+    "generated_token_count": 21,
+    "peak_resident_megabytes_maximum": 2309.59375,
+    "peak_swap_used_megabytes_maximum": 1.51171875,
+    "tokens_identical_across_runs": true,
+    "answer_text": " In this image we can see a statue, water, trees, buildings, sky and the clouds.",
+    "all_runs": [
+      {
+        "total_seconds": 22.169023554999967,
+        "vision_encoder_seconds": 18.48248921100003,
+        "connector_seconds": 0.11088778099997398,
+        "decoder_prefill_seconds": 1.4401596679999784,
+        "language_model_head_prefill_seconds": 0.21452822299988838,
+        "decode_steps": 20,
+        "decode_milliseconds_per_token": 92.299756850025,
+        "peak_resident_megabytes": 2308.1875,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 22.932597105000013,
+        "vision_encoder_seconds": 16.947739469,
+        "connector_seconds": 0.13148058600017976,
+        "decoder_prefill_seconds": 2.6335950689999663,
+        "language_model_head_prefill_seconds": 0.6838712019998638,
+        "decode_steps": 20,
+        "decode_milliseconds_per_token": 119.3602440999939,
+        "peak_resident_megabytes": 2309.5625,
+        "peak_swap_used_megabytes": 1.51171875
+      },
+      {
+        "total_seconds": 22.769669714999964,
+        "vision_encoder_seconds": 17.134944143999974,
+        "connector_seconds": 0.15509427300003154,
+        "decoder_prefill_seconds": 2.563689824999983,
+        "language_model_head_prefill_seconds": 0.7438475409999228,
+        "decode_steps": 20,
+        "decode_milliseconds_per_token": 99.40095389999897,
+        "peak_resident_megabytes": 2309.59375,
+        "peak_swap_used_megabytes": 1.51171875
+      }
+    ]
+  },
+  {
+    "case_name": "photo_square",
+    "number_of_tiles": 17,
+    "input_token_count": 1142,
+    "processor_seconds_median": 0.5915982760000134,
+    "total_seconds_median": 72.51881190300014,
+    "vision_encoder_seconds_median": 63.140829420000046,
+    "connector_seconds_median": 0.3934251559999211,
+    "decoder_prefill_seconds_median": 6.494577444000015,
+    "language_model_head_prefill_seconds_median": 0.7119259319999856,
+    "decode_milliseconds_per_token_median": 143.45815912503213,
+    "generated_token_count": 9,
+    "peak_resident_megabytes_maximum": 3767.78515625,
+    "peak_swap_used_megabytes_maximum": 5.03515625,
+    "tokens_identical_across_runs": true,
+    "answer_text": " There is a bird on the candy.",
+    "all_runs": [
+      {
+        "total_seconds": 71.99478951599986,
+        "vision_encoder_seconds": 63.140829420000046,
+        "connector_seconds": 0.3612619170000926,
+        "decoder_prefill_seconds": 6.494577444000015,
+        "language_model_head_prefill_seconds": 0.6962211200000183,
+        "decode_steps": 8,
+        "decode_milliseconds_per_token": 143.45815912503213,
+        "peak_resident_megabytes": 3767.78515625,
+        "peak_swap_used_megabytes": 5.03515625
+      },
+      {
+        "total_seconds": 73.86099027199998,
+        "vision_encoder_seconds": 64.78060110199999,
+        "connector_seconds": 0.3934251559999211,
+        "decoder_prefill_seconds": 6.478869054999905,
+        "language_model_head_prefill_seconds": 0.7119259319999856,
+        "decode_steps": 8,
+        "decode_milliseconds_per_token": 147.74997612511243,
+        "peak_resident_megabytes": 3765.9296875,
+        "peak_swap_used_megabytes": 5.03515625
+      },
+      {
+        "total_seconds": 72.51881190300014,
+        "vision_encoder_seconds": 63.08475778900015,
+        "connector_seconds": 0.4116338020000967,
+        "decoder_prefill_seconds": 6.897077172000081,
+        "language_model_head_prefill_seconds": 0.7145239740000306,
+        "decode_steps": 8,
+        "decode_milliseconds_per_token": 133.19719937507557,
+        "peak_resident_megabytes": 3764.25,
+        "peak_swap_used_megabytes": 5.03515625
+      }
+    ]
+  }
+]
